@@ -9,4 +9,4 @@ Informe de **1 a 2 páginas** con estas secciones:
 
 ## Entrega
 Subí a esta carpeta **únicamente** el archivo 
-https://notebooklm.link.google/bjrZI9Nmz8H8
+https://docs.google.com/document/d/1c83hWo85vzBy7Co6XubSyCt_0SmASW6-PKZ1fsfTNZw/edit?usp=sharing
