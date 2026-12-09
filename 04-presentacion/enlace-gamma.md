@@ -1,6 +1,6 @@
 # Presentación en Gamma
 
-- **Enlace público de Gamma:**
+- **Enlace público de Gamma:*https://gamma.app/docs/Modulo-Higiene-y-Seguridad-Laboral-74dl7f2n9bju250*
 
 ## Estructura obligatoria (5 láminas)
 1. Portada (módulo, nombre, tecnicatura)
