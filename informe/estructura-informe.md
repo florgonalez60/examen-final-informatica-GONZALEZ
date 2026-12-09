@@ -8,4 +8,5 @@ Informe de **1 a 2 páginas** con estas secciones:
 4. **Recomendación final**
 
 ## Entrega
-Subí a esta carpeta **únicamente** el archivo `informe.docx`.https://docs.google.com/document/d/1N2WglKQ6jjdaXHeIFf0qiZ4djgnwJf2dHi9W0eAxV_U/edit?usp=sharing
+Subí a esta carpeta **únicamente** el archivo 
+https://notebooklm.link.google/G0W1TQmefxdN
